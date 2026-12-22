@@ -47,16 +47,16 @@
 <ul><li>87 opções e busca livre por nome de produto</li><li>Prévia das ofertas antes de publicar</li><li>Foto quando disponível, preço e link de afiliado</li><li>Disparador para contatos que autorizaram mensagens</li></ul>
 <p class="fine">Você precisa de uma conta de afiliado com acesso aprovado à API da Shopee, WhatsApp conectado e permissão para publicar nos grupos.</p></div>
 <div class="panel deal"><strong>ACESSO POR 1 MÊS</strong><div class="price">R$ 39,90<small> / mês</small></div><strong>Disparador incluído sem custo extra</strong>
-<p style="margin-top:16px">Peça o Pix pelo WhatsApp. A equipe confirma o pagamento e libera seu acesso por um mês. Para continuar, pague o próximo mês por Pix quando quiser.</p>
-<a class="btn buy" href="https://wa.me/5554997000038" target="_blank" rel="noopener">Pedir Pix pelo WhatsApp</a>
-<p class="fine">Sem cartão, sem cobrança automática. A conversa abre com a mensagem pronta para você enviar.</p></div></div></section>
+<p style="margin-top:16px">Pague um mês por Pix e use as duas ferramentas. Ao fim do período, você decide se quer renovar por mais um mês.</p>
+<a class="btn" href="#assinatura">Como assinar por Pix</a>
+<p class="fine">Sem cartão e sem cobrança automática.</p></div></div></section>
 <section class="wrap pad faq" id="duvidas"><h2>Antes de começar</h2>
 <details><summary>Preciso ter um grupo cheio?</summary><p>Você pode começar com um grupo pequeno. Escolha um nicho, mostre uma oferta de exemplo e divulgue o convite onde tiver autorização. O Disparador ajuda a organizar os convites. A entrada é voluntária e não há garantia de lotação.</p></details>
 <details><summary>Posso divulgar os produtos que eu quiser?</summary><p>Digite termos como “fone bluetooth, tênis, cafeteira” ou selecione categorias. O robô procura produtos elegíveis e publica quando encontra uma oferta nova dentro dos filtros. A disponibilidade da Shopee pode afetar o intervalo.</p></details>
 <details><summary>Quem paga minhas comissões?</summary><p>A Shopee calcula e valida as comissões no Programa de Afiliados. Cancelamentos, devoluções e fraude podem invalidar uma venda. A assinatura paga o uso das ferramentas da Kopcode.</p></details>
-<details><summary>Como funciona a renovação por Pix?</summary><p>Cada Pix de R$ 39,90 dá acesso ao robô e ao Disparador por um mês após a confirmação da equipe. Para renovar, solicite um novo Pix pelo WhatsApp. Se não quiser continuar, basta não renovar.</p></details>
+<details id="assinatura"><summary>Como funciona a assinatura por Pix?</summary><p>O pagamento de R$ 39,90 libera um mês de acesso após a confirmação. A renovação é feita com um novo Pix. Se não quiser continuar, basta não renovar. Esta página ainda não recebe pagamentos.</p></details>
 <details><summary>Já tenho acesso. Onde entro?</summary><p><a href="https://achadinhos.kopcode.com.br/">Abrir o painel do Achadinhos Kop ↗</a></p></details>
-<a class="btn buy" target="_blank" rel="noopener" href="https://wa.me/5554997000038">Quero assinar por R$ 39,90</a></section></main>
+<a class="btn" href="#plano">Ver o plano de R$ 39,90</a></section></main>
 <footer class="wrap row"><b>Achadinhos Kop · Kopcode</b><span>Ferramenta independente da Shopee e do WhatsApp.</span><a href="https://achadinhos.kopcode.com.br/">Área do assinante</a></footer>
 <div class="mobile" hidden><strong>R$ 39,90 / mês</strong><a class="btn" href="#plano">Ver plano</a></div>
 <script>
@@ -72,8 +72,8 @@ function calculate(){
 }
 el('orders').oninput=el('fee').oninput=calculate
 calculate()
+document.querySelector('a[href="#assinatura"]').onclick=()=>{el('assinatura').open=true}
 el('example').onclick=()=>el('clique').scrollIntoView()
-for(const a of document.querySelectorAll('.buy'))a.href+='?text='+encodeURIComponent('Olá! Quero assinar o Robô de Achadinhos com o Disparador incluído por R$ 39,90 por um mês. Podem confirmar os requisitos e me enviar o Pix?')
 function sticky(){document.querySelector('.mobile').hidden=window.scrollY<500||el('plano').getBoundingClientRect().top<window.innerHeight}
 window.addEventListener('scroll',sticky,{passive:true});sticky()
 </script></body></html>
